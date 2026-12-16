@@ -1,0 +1,29 @@
+# Maven
+backend/target/
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Archivos subidos
+backend/uploads/
+
+# Variables de entorno
+.env
+*.env
+
+# H2
+*.db
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
